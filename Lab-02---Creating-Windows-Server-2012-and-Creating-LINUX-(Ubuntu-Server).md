@@ -124,3 +124,40 @@ Provide key pair name: 'sewmi-aws' - Click 'Download Key Pair' and select 'Launc
 
  (14) ifconfig result 
 ![](https://github.com/SewmiGitHub/Images/blob/master/45.JPG?raw=true)
+
+
+# ADDITIONAL
+
+(1) Install Apache server so that when you get the AMI you can verify your results 46
+![](https://github.com/SewmiGitHub/Images/blob/master/46.JPG?raw=true)
+
+(2) Installing Apache web server 
+![](https://github.com/SewmiGitHub/Images/blob/master/47.JPG?raw=true)
+
+(3) Look for accessibility (URL) 
+![](https://github.com/SewmiGitHub/Images/blob/master/50.JPG?raw=true)
+
+(4) Results
+![](https://github.com/SewmiGitHub/Images/blob/master/51.JPG?raw=true)
+
+#Part 01:Creating the AMI from an Instance 
+
+(1) Under 'INSTANCES' - 'Instances' - 'Actions' - 'Image' - 'Create Image' 55
+![](https://github.com/SewmiGitHub/Images/blob/master/55.jpg?raw=true)
+
+(2) Provide a name for the instance - 'Image One of Ubuntu'
+![](https://github.com/SewmiGitHub/Images/blob/master/56.JPG?raw=true)
+
+(3) AMI that was created 
+![](https://github.com/SewmiGitHub/Images/blob/master/59.JPG?raw=true)
+
+#Part 02:Creating an AMI from a Snapshot
+
+(1) Go to 'ELASTIC BLOCK STORAGE' - 'Snapshots' - 'Create Image' 
+![](https://github.com/SewmiGitHub/Images/blob/master/61.jpg?raw=true)
+
+(2) Provide a name for the image - 'New' 
+![](https://github.com/SewmiGitHub/Images/blob/master/64.JPG?raw=true)
+
+(3) The AMI that was created 
+![](https://github.com/SewmiGitHub/Images/blob/master/66.JPG?raw=true)
