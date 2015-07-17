@@ -161,3 +161,16 @@ Provide key pair name: 'sewmi-aws' - Click 'Download Key Pair' and select 'Launc
 
 (3) The AMI that was created 
 ![](https://github.com/SewmiGitHub/Images/blob/master/66.JPG?raw=true)
+
+# Verification
+
+(1) Go to your previous instance. Terminate it. Right Click 'Instance State' - 'Terminate' 
+![](https://github.com/SewmiGitHub/Images/blob/master/67.png?raw=true)
+
+(2) Go to 'IMAGES' - AMIs'. Select image - 'New' Right Click - 'Launch' 
+![](https://github.com/SewmiGitHub/Images/blob/master/68.png?raw=true)
+
+(3) Proceed to create your image once again. You can verify if this is the same instance you had before (and not a new one) by looking if Apache Web Server has been installed to it.
+
+![](https://github.com/SewmiGitHub/Images/blob/master/69.png?raw=true)
+
