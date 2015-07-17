@@ -79,3 +79,48 @@ Provide key pair name: 'sewmi-aws' - Click 'Download Key Pair' and select 'Launc
  (22) You are connected to your Server 2012 Instance.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/26.jpg?raw=true)
+
+
+# Creation of LINUX Server in Amazon AWS
+
+(1) Select 'Ubuntu Server 14.0.4 LTS (PV) (or any other desired LINUX platform with - 'Free tier eligible' 28
+![](https://github.com/SewmiGitHub/Images/blob/master/28.JPG?raw=true)
+
+(2) Select 'Micro instances - t1.micro' - 'Next: Configure Instance Details'
+![](https://github.com/SewmiGitHub/Images/blob/master/29.JPG?raw=true)
+
+(3) Select the number of instances i.e 1 and click 'Next:Add Storage'
+![](https://github.com/SewmiGitHub/Images/blob/master/30.JPG?raw=true)
+
+(4) Provide a necessary value for memory (in here i have given 8GB, but you could go up to 30GB) and click 'Next:Tag Instance'
+![](https://github.com/SewmiGitHub/Images/blob/master/31.JPG?raw=true)
+
+(5) Provide a name for your instance - Ubuntu Server and click 'Next:Configure Security Group'
+![](https://github.com/SewmiGitHub/Images/blob/master/32.JPG?raw=true)
+
+(6) 'Assign a security group' - 'Create a new security group' (leave defaults) - 'Review and Launch' 
+![](https://github.com/SewmiGitHub/Images/blob/master/33.JPG?raw=true)
+
+(7) Verify details and click 'Launch'
+![](https://github.com/SewmiGitHub/Images/blob/master/34.JPG?raw=true)
+
+(8) Select you key pair - 'Launch Instances'
+![](https://github.com/SewmiGitHub/Images/blob/master/35.JPG?raw=true)
+
+(9) Launch Status
+![](https://github.com/SewmiGitHub/Images/blob/master/36.JPG?raw=true)
+
+ (10) Created Instance
+![](https://github.com/SewmiGitHub/Images/blob/master/37.JPG?raw=true)
+
+ (11) Right Click on your server instance - 'Connect'
+![](https://github.com/SewmiGitHub/Images/blob/master/38.jpg?raw=true)
+
+ (12) How you can connect to your server instance 
+![](https://github.com/SewmiGitHub/Images/blob/master/39.JPG?raw=true)
+
+ (13) Select an appropriate SSH Client (I have used SecureCRT) and provide the Hostname (52.25.176.41) and Username (ubuntu) 
+![](https://github.com/SewmiGitHub/Images/blob/master/44.JPG?raw=true)
+
+ (14) ifconfig result 
+![](https://github.com/SewmiGitHub/Images/blob/master/45.JPG?raw=true)
