@@ -5,3 +5,25 @@
 # Create a Bucket
 The purpose of creating a bucket is to store data in Amazon S3. It can be used to store and retrieve any amount of data, anytime, from anywhere on the web. You can read, write and delete ranging in size from 1 byte to 5TB each. The number of objects you can store is unlimited. Each object is stored in a bucket with a unique key that you assign.
 
+1. Sign into the AWS Management Console and open the Amazon S3 console at https://console.aws.amazon.com/s3.
+
+2. Provide a UNIQUE bucket name (unique across all existing bucket names in Amazon S3 - avoid special characters and UPPER CASE (for example - for Oregon Region - You cannot have special character (eg: @) or UPPER CASE characters in the Bucket name).
+
+3. Provide the Region where you need to create your bucket.
+
+4. Select Create.
+
+## Add an object to a Bucket
+I shall be adding a text file to the bucket.
+
+1. Select the bucket to which you wish to upload the File. Eg: it12101566bucket in my example.
+
+2. Select 'Upload'
+
+3. Select the file you need you upload - Click 'Add Files', then Click 'Start Upload'.
+
+## View/Download an Object
+
+1. To view or download an object - Right Click - Open/Download.
+
+# Create a Microsoft SQL Server Database within an RDS Instance
