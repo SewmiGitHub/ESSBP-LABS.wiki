@@ -26,4 +26,20 @@ I shall be adding a text file to the bucket.
 
 1. To view or download an object - Right Click - Open/Download.
 
+## Movie an Object
+
+You can move the object to a different bucket or folder. I will be moving an object to another folder.
+
+1. Right Click on Object you need to move - 'Cut', Open the folder you need to move it to - 'Paste'.
+
+
+## Delete an Object/Bucket
+
+I shall be deleting a bucket.
+
+1. Right Click on the bucket you wish to remove - 'Delete'.
+
+
+2. Provide the name of the bucket you wish to delete - 'Delete'. 
+
 # Create a Microsoft SQL Server Database within an RDS Instance
