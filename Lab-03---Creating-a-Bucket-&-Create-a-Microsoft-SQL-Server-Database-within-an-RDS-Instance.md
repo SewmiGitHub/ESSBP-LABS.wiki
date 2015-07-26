@@ -43,3 +43,7 @@ I shall be deleting a bucket.
 2. Provide the name of the bucket you wish to delete - 'Delete'. 
 
 # Create a Microsoft SQL Server Database within an RDS Instance
+
+## Launch an Launch an Amazon RDS Database Instance
+
+## Create an SQL Server database within the RDS instance
