@@ -46,4 +46,6 @@ I shall be deleting a bucket.
 
 ## Launch an Launch an Amazon RDS Database Instance
 
+You can create a database while creating the instance as well.
+1. 
 ## Create an SQL Server database within the RDS instance
