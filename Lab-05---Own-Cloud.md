@@ -1,3 +1,114 @@
 # OwnCloud
 
 This Lab consists of the steps required to set up Own Cloud in Cent OS 7.0.
+
+# Installing OwnCloud
+OwnCloud is a web suite that provides a cloud storage over the network, where data can be uploaded via web browser or using software client. Data will be stored on the server and can be downloaded or accessed any time with browser or desktop client or smartphone app.
+
+## Prerequisites:
+You need to install PHP, Apache web server and MySQL server on CentOS 7.
+MariaDB is a community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
+1.Use the following command to install php, mariadb in your Server.
+
+yum install httpd php php-mysql mariadb-server mariadb sqlite php-dom php-mbstring php-gd php-pdo wget
+
+2.Set SELinux to allow OwnCloud to write the data using the following command.
+
+setsebool -P httpd_unified 1
+
+3.Use the following commands to allow apache in firewall.
+
+firewall-cmd --permanent --zone=public --add-service=http
+firewall-cmd --permanent --zone=public --add-service=https
+firewall-cmd --reload
+
+4.Start Apache and MariaDB.
+
+systemctl start httpd.service
+systemctl start mariadb.service
+
+5.You need to Auto start the services at system start-up.
+
+systemctl enable httpd.service
+systemctl enable mariadb.service
+
+## Downloading and Setting up OwnCloud:
+1.Use the following command to download OwnCloud.
+
+wget https://download.owncloud.org/community/owncloud-7.0.0.tar.bz2
+
+2.Extract the downloaded archive.
+
+tar -jxvf owncloud-7.0.0.tar.bz2 -C /var/www/html/
+
+3.You need to allow the web server to read and write the files on cloud directory using the following command.
+
+chown -R apache.apache /var/www/html/owncloud/
+
+## Create the Database:
+1.To start MariaDB, execute the following commands:
+
+service mysqld restart
+systemctl start mariadb.service
+
+To autostart MariaDB, execute the following command:
+
+systemctl enable mariadb.service
+
+2.After you started MariaDB (do this only once), execute the following command:
+
+/usr/bin/mysql_secure_installation
+
+
+Provide the following response to the step in the installation process.
+•	Enter current password for root (enter for none): - Simply just enter because no password is set.
+•	Set root password? [Y/n]:- Type Y and Enter for setting up the root password.
+•	New password: - Type new password and Enter.
+•	Re-enter new password: - Re-Type new password and Enter.
+•	Remove anonymous users? [Y/n]:- Type Y to Remove anonymous user and press Enter.
+•	Disallow root login remotely? [Y/n]:- Type Y to disable root login remotely and press Enter.
+•	Remove test database and access to it? [Y/n]:- Type Y to remove test database and press Enter.
+•	Reload privilege tables now? [Y/n] :- Type Y to save the changes and press Enter
+
+3.Login to MySQL server using the following command.
+
+mysql -u root –p
+
+4.Create database called “clouddb” using the following command.
+
+create database clouddb;
+
+5.Allow “clouddbuser” to access the “clouddb” database on localhost with predefined password.
+
+grant all on clouddb.* to 'clouddbuser'@'localhost' identified by 'password';
+
+## Configuring the Apache server:
+1.Create an external config file instead of modifying main file using the following command.
+
+vi /etc/httpd/conf.d/owncloud.conf
+
+2.Add the following lines of code to the file.
+<IfModule mod_alias.c>
+Alias /owncloud /var/www/html/owncloud
+</IfModule>
+<Directory “/var/www/html/owncloud”>
+Options Indexes FollowSymLinks
+AllowOverride All
+Order allow,deny
+allow from all
+</Directory>
+
+3.Restart all services related to Apache server.
+
+systemctl restart httpd.service
+
+## Configuring ownCloud:
+1.Open up web browser, point a URL to http://your-ip-address/owncloud ( http://Your-custom-domain). Browser will automatically take you to ownCloud setup page where it must be configured before going to live.
+
+2.Enter admin user name, password, and data folder location and database details. You can choose any one of the database from SQLite or MySQL. If you choose SQLite database, you do not require to enter database details. Whereas MySQL database requires database user, password and data base name.
+
+3.Home page will look like this, you can start uploading the contents using upload button.
+
+
+
+
