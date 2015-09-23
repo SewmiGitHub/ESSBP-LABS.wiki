@@ -9,23 +9,27 @@ OwnCloud is a web suite that provides a cloud storage over the network, where da
 You need to install PHP, Apache web server and MySQL server on CentOS 7.
 MariaDB is a community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
 1.Use the following command to install php, mariadb in your Server.
-![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/1.JPG)
+
 yum install httpd php php-mysql mariadb-server mariadb sqlite php-dom php-mbstring php-gd php-pdo wget
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/1.JPG)
 
 2.Set SELinux to allow OwnCloud to write the data using the following command.
 
 setsebool -P httpd_unified 1
+https://github.com/SewmiGitHub/Images/blob/master/Owncloud/2.JPG
 
 3.Use the following commands to allow apache in firewall.
 
 firewall-cmd --permanent --zone=public --add-service=http
 firewall-cmd --permanent --zone=public --add-service=https
 firewall-cmd --reload
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/3.JPG)
 
 4.Start Apache and MariaDB.
 
 systemctl start httpd.service
 systemctl start mariadb.service
+
 
 5.You need to Auto start the services at system start-up.
 
