@@ -86,7 +86,7 @@ Provide the following response to the step in the installation process.
 •	Remove test database and access to it? [Y/n]:- Type Y to remove test database and press Enter.
 •	Reload privilege tables now? [Y/n] :- Type Y to save the changes and press Enter
 
-![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/11.JPG)
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/21.JPG)
 
 3.Login to MySQL server using the following command.
 
