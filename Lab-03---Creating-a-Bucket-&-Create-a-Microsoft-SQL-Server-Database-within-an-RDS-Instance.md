@@ -78,11 +78,11 @@ I shall be deleting a bucket.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/1.JPG)
 
-3. Select the 'MySQL' Engine.
+3.Select the 'MySQL' Engine.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/2.JPG)
 
-4. Select 'No, this instance is intended for use outside production or under the RDS Free Usage Tier' - 'Next Step'.
+4.Select 'No, this instance is intended for use outside production or under the RDS Free Usage Tier' - 'Next Step'.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/3.JPG)
 
@@ -94,7 +94,7 @@ I shall be deleting a bucket.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/5.JPG)
 
-7. Configure Advanced Settings. 
+7.Configure Advanced Settings. 
 Provide a 'Database Name' 
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/7.JPG)
@@ -105,14 +105,13 @@ Select 'Launch DB Instance'
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/9.JPG)
 
-8. Summary - To view the created DB Instance, select 'View Your DB Instance'.
+8.Summary - To view the created DB Instance, select 'View Your DB Instance'.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/10.JPG)
 
-9. You can view the RDS database instance that you created.
+9.You can view the RDS database instance that you created.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/11.JPG)
-
- 10.  Select the instance to view more detials.
+10.Select the instance to view more detials.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/12.JPG)
