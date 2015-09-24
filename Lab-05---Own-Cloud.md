@@ -23,7 +23,9 @@ setsebool -P httpd_unified 1
 3.Use the following commands to allow apache in firewall.
 
 firewall-cmd --permanent --zone=public --add-service=http
+
 firewall-cmd --permanent --zone=public --add-service=https
+
 firewall-cmd --reload
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/3.JPG)
