@@ -7,11 +7,19 @@ The purpose of creating a bucket is to store data in Amazon S3. It can be used t
 
 1. Sign into the AWS Management Console and open the Amazon S3 console at https://console.aws.amazon.com/s3.
 
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/1.JPG)
+
 2. Provide a UNIQUE bucket name (unique across all existing bucket names in Amazon S3 - avoid special characters and UPPER CASE (for example - for Oregon Region - You cannot have special character (eg: @) or UPPER CASE characters in the Bucket name).
 
 3. Provide the Region where you need to create your bucket.
 
 4. Select Create.
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/2.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/3.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/4.JPG)
 
 ## Add an object to a Bucket
 I shall be adding a text file to the bucket.
@@ -20,18 +28,31 @@ I shall be adding a text file to the bucket.
 
 2. Select 'Upload'
 
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/5.JPG)
+
 3. Select the file you need you upload - Click 'Add Files', then Click 'Start Upload'.
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/6.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/7.JPG)
 
 ## View/Download an Object
 
 1. To view or download an object - Right Click - Open/Download.
 
-## Movie an Object
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/8.JPG)
+
+## Move an Object
 
 You can move the object to a different bucket or folder. I will be moving an object to another folder.
 
 1. Right Click on Object you need to move - 'Cut', Open the folder you need to move it to - 'Paste'.
 
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/9.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/10.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/11.JPG)
 
 ## Delete an Object/Bucket
 
@@ -39,8 +60,13 @@ I shall be deleting a bucket.
 
 1. Right Click on the bucket you wish to remove - 'Delete'.
 
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/12.JPG)
 
 2. Provide the name of the bucket you wish to delete - 'Delete'. 
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/13.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/14.JPG)
 
 # Create a Microsoft SQL Server Database within an RDS Instance
 
