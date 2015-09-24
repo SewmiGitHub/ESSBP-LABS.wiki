@@ -30,22 +30,24 @@ firewall-cmd --reload
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/3.JPG)
 
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/4.JPG)
+
 4.Start Apache and MariaDB.
 
 systemctl start httpd.service
 
 systemctl start mariadb.service
 
-![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/4.JPG)
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/5.JPG)
 
 5.You need to Auto start the services at system start-up.
 
 systemctl enable httpd.service
 systemctl enable mariadb.service
 
-![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/5.JPG)
-
 ![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/6.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/7.JPG)
 
 ## Downloading and Setting up OwnCloud:
 1.Use the following command to download OwnCloud.
@@ -56,13 +58,13 @@ wget https://download.owncloud.org/community/owncloud-7.0.0.tar.bz2
 
 tar -jxvf owncloud-7.0.0.tar.bz2 -C /var/www/html/
 
-![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/7.JPG)
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/8.JPG)
 
 3.You need to allow the web server to read and write the files on cloud directory using the following command.
 
 chown -R apache.apache /var/www/html/owncloud/
 
-![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/8.JPG)
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/9.JPG)
 
 ## Create the Database:
 1.To start MariaDB, execute the following commands:
