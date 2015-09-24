@@ -124,7 +124,7 @@ grant all on clouddb.* to 'clouddbuser'@'localhost' identified by 'password';
 
 vi /etc/httpd/conf.d/owncloud.conf
 
-![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/16.JPG)
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/17.JPG)
 
 2.Add the following lines of code to the file.
 <IfModule mod_alias.c>
@@ -137,7 +137,7 @@ Order allow,deny
 allow from all
 </Directory>
 
-![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/17.JPG)
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/18.JPG)
 
 3.Restart all services related to Apache server.
 
