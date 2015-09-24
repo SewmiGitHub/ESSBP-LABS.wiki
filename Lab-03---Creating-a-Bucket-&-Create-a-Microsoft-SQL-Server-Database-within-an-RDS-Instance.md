@@ -74,7 +74,7 @@ I shall be deleting a bucket.
 
 1.In order to create an Instance, Go to 'Amazon Web Services' - 'Database' - 'RDS'
 
-2.Under 'Instance' - Select 'Launch DB Instance'
+2.Under 'Instance' - Select 'Launch DB Instance'.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/1.JPG)
 
@@ -90,11 +90,11 @@ I shall be deleting a bucket.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/4.JPG)
 
-6.Specify the DB Details - Settings
+6.Specify the DB Details - Settings.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/5.JPG)
 
-7. Configure Advanced Settings 
+7. Configure Advanced Settings. 
 Provide a 'Database Name' 
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/7.JPG)
