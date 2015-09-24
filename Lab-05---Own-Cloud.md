@@ -31,6 +31,7 @@ firewall-cmd --reload
 4.Start Apache and MariaDB.
 
 systemctl start httpd.service
+
 systemctl start mariadb.service
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/4.JPG)
@@ -88,22 +89,34 @@ Provide the following response to the step in the installation process.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/21.JPG)
 
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/11.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/12.JPG)
+
 3.Login to MySQL server using the following command.
 
 mysql -u root –p
+
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/13.JPG)
 
 4.Create database called “clouddb” using the following command.
 
 create database clouddb;
 
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/14.JPG)
+
 5.Allow “clouddbuser” to access the “clouddb” database on localhost with predefined password.
 
 grant all on clouddb.* to 'clouddbuser'@'localhost' identified by 'password';
+
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/15.JPG)
 
 ## Configuring the Apache server:
 1.Create an external config file instead of modifying main file using the following command.
 
 vi /etc/httpd/conf.d/owncloud.conf
+
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/16.JPG)
 
 2.Add the following lines of code to the file.
 <IfModule mod_alias.c>
@@ -116,16 +129,25 @@ Order allow,deny
 allow from all
 </Directory>
 
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/17.JPG)
+
 3.Restart all services related to Apache server.
 
 systemctl restart httpd.service
 
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/19.JPG)
+
 ## Configuring ownCloud:
 1.Open up web browser, point a URL to http://your-ip-address/owncloud ( http://Your-custom-domain). Browser will automatically take you to ownCloud setup page where it must be configured before going to live.
 
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/22.JPG)
+
 2.Enter admin user name, password, and data folder location and database details. You can choose any one of the database from SQLite or MySQL. If you choose SQLite database, you do not require to enter database details. Whereas MySQL database requires database user, password and data base name.
+
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/23.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/24.JPG)
 
 3.Home page will look like this, you can start uploading the contents using upload button.
 
-
-
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/25.JPG)
