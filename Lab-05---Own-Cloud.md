@@ -55,17 +55,19 @@ systemctl enable mariadb.service
 
 wget https://download.owncloud.org/community/owncloud-7.0.0.tar.bz2
 
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/8.JPG)
+
 2.Extract the downloaded archive.
 
 tar -jxvf owncloud-7.0.0.tar.bz2 -C /var/www/html/
 
-![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/8.JPG)
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/9.JPG)
 
 3.You need to allow the web server to read and write the files on cloud directory using the following command.
 
 chown -R apache.apache /var/www/html/owncloud/
 
-![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/9.JPG)
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/10.JPG)
 
 ## Create the Database:
 1.To start MariaDB, execute the following commands:
