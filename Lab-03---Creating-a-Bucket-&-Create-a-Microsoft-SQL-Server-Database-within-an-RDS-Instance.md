@@ -113,6 +113,6 @@ Select 'Launch DB Instance'
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/11.JPG)
 
-10. Select the instance to view more detials.
+ 10.  Select the instance to view more detials.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/12.JPG)
