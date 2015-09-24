@@ -72,26 +72,47 @@ I shall be deleting a bucket.
 
 ## Create an SQL Server database within the RDS instance
 
+1.In order to create an Instance, Go to 'Amazon Web Services' - 'Database' - 'RDS'
+
+2.Under 'Instance' - Select 'Launch DB Instance'
+
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/1.JPG)
+
+3. Select the 'MySQL' Engine.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/2.JPG)
 
+4. Select 'No, this instance is intended for use outside production or under the RDS Free Usage Tier' - 'Next Step'.
+
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/3.JPG)
+
+5.Specify the DB Details. 
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/4.JPG)
 
+6.Specify the DB Details - Settings
+
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/5.JPG)
 
-![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/6.JPG)
+7. Configure Advanced Settings 
+Provide a 'Database Name' 
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/7.JPG)
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/8.JPG)
 
+Select 'Launch DB Instance'
+
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/9.JPG)
+
+8. Summary - To view the created DB Instance, select 'View Your DB Instance'.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/10.JPG)
 
+9. You can view the RDS database instance that you created.
+
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/11.JPG)
+
+10. Select the instance to view more detials.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/12.JPG)
