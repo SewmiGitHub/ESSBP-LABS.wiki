@@ -5,15 +5,15 @@
 # Create a Bucket
 The purpose of creating a bucket is to store data in Amazon S3. It can be used to store and retrieve any amount of data, anytime, from anywhere on the web. You can read, write and delete ranging in size from 1 byte to 5TB each. The number of objects you can store is unlimited. Each object is stored in a bucket with a unique key that you assign.
 
-1. Sign into the AWS Management Console and open the Amazon S3 console at https://console.aws.amazon.com/s3.
+1.Sign into the AWS Management Console and open the Amazon S3 console at https://console.aws.amazon.com/s3.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/1.JPG)
 
-2. Provide a UNIQUE bucket name (unique across all existing bucket names in Amazon S3 - avoid special characters and UPPER CASE (for example - for Oregon Region - You cannot have special character (eg: @) or UPPER CASE characters in the Bucket name).
+2.Provide a UNIQUE bucket name (unique across all existing bucket names in Amazon S3 - avoid special characters and UPPER CASE (for example - for Oregon Region - You cannot have special character (eg: @) or UPPER CASE characters in the Bucket name).
 
-3. Provide the Region where you need to create your bucket.
+3.Provide the Region where you need to create your bucket.
 
-4. Select Create.
+4.Select Create.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/2.JPG)
 
@@ -24,13 +24,13 @@ The purpose of creating a bucket is to store data in Amazon S3. It can be used t
 ## Add an object to a Bucket
 I shall be adding a text file to the bucket.
 
-1. Select the bucket to which you wish to upload the File. Eg: it12101566bucket in my example.
+1.Select the bucket to which you wish to upload the File. Eg: it12101566bucket in my example.
 
-2. Select 'Upload'
+2.Select 'Upload'
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/5.JPG)
 
-3. Select the file you need you upload - Click 'Add Files', then Click 'Start Upload'.
+3.Select the file you need you upload - Click 'Add Files', then Click 'Start Upload'.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/6.JPG)
 
@@ -46,7 +46,7 @@ I shall be adding a text file to the bucket.
 
 You can move the object to a different bucket or folder. I will be moving an object to another folder.
 
-1. Right Click on Object you need to move - 'Cut', Open the folder you need to move it to - 'Paste'.
+1.Right Click on Object you need to move - 'Cut', Open the folder you need to move it to - 'Paste'.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/9.JPG)
 
@@ -58,11 +58,11 @@ You can move the object to a different bucket or folder. I will be moving an obj
 
 I shall be deleting a bucket.
 
-1. Right Click on the bucket you wish to remove - 'Delete'.
+1.Right Click on the bucket you wish to remove - 'Delete'.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/12.JPG)
 
-2. Provide the name of the bucket you wish to delete - 'Delete'. 
+2.Provide the name of the bucket you wish to delete - 'Delete'. 
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/13.JPG)
 
