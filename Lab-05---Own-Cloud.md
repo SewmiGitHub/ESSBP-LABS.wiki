@@ -11,18 +11,21 @@ MariaDB is a community-developed fork of the MySQL relational database managemen
 1.Use the following command to install php, mariadb in your Server.
 
 yum install httpd php php-mysql mariadb-server mariadb sqlite php-dom php-mbstring php-gd php-pdo wget
+
 ![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/1.JPG)
 
 2.Set SELinux to allow OwnCloud to write the data using the following command.
 
 setsebool -P httpd_unified 1
-https://github.com/SewmiGitHub/Images/blob/master/Owncloud/2.JPG
+
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/2.JPG)
 
 3.Use the following commands to allow apache in firewall.
 
 firewall-cmd --permanent --zone=public --add-service=http
 firewall-cmd --permanent --zone=public --add-service=https
 firewall-cmd --reload
+
 ![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/3.JPG)
 
 4.Start Apache and MariaDB.
@@ -30,11 +33,16 @@ firewall-cmd --reload
 systemctl start httpd.service
 systemctl start mariadb.service
 
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/4.JPG)
 
 5.You need to Auto start the services at system start-up.
 
 systemctl enable httpd.service
 systemctl enable mariadb.service
+
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/5.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/6.JPG)
 
 ## Downloading and Setting up OwnCloud:
 1.Use the following command to download OwnCloud.
@@ -45,9 +53,13 @@ wget https://download.owncloud.org/community/owncloud-7.0.0.tar.bz2
 
 tar -jxvf owncloud-7.0.0.tar.bz2 -C /var/www/html/
 
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/7.JPG)
+
 3.You need to allow the web server to read and write the files on cloud directory using the following command.
 
 chown -R apache.apache /var/www/html/owncloud/
+
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/8.JPG)
 
 ## Create the Database:
 1.To start MariaDB, execute the following commands:
@@ -73,6 +85,8 @@ Provide the following response to the step in the installation process.
 •	Disallow root login remotely? [Y/n]:- Type Y to disable root login remotely and press Enter.
 •	Remove test database and access to it? [Y/n]:- Type Y to remove test database and press Enter.
 •	Reload privilege tables now? [Y/n] :- Type Y to save the changes and press Enter
+
+![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/11-II.JPG)
 
 3.Login to MySQL server using the following command.
 
@@ -112,7 +126,6 @@ systemctl restart httpd.service
 2.Enter admin user name, password, and data folder location and database details. You can choose any one of the database from SQLite or MySQL. If you choose SQLite database, you do not require to enter database details. Whereas MySQL database requires database user, password and data base name.
 
 3.Home page will look like this, you can start uploading the contents using upload button.
-
 
 
 
