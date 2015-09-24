@@ -70,8 +70,28 @@ I shall be deleting a bucket.
 
 # Create a Microsoft SQL Server Database within an RDS Instance
 
-## Launch an Launch an Amazon RDS Database Instance
-
-You can create a database while creating the instance as well.
-1. 
 ## Create an SQL Server database within the RDS instance
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/1.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/2.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/3.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/4.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/5.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/6.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/7.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/8.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/9.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/10.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/11.JPG)
+
+![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/12.JPG)
