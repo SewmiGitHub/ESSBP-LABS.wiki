@@ -43,6 +43,7 @@ systemctl start mariadb.service
 5.You need to Auto start the services at system start-up.
 
 systemctl enable httpd.service
+
 systemctl enable mariadb.service
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/Owncloud/6.JPG)
@@ -70,6 +71,7 @@ chown -R apache.apache /var/www/html/owncloud/
 1.To start MariaDB, execute the following commands:
 
 service mysqld restart
+
 systemctl start mariadb.service
 
 To autostart MariaDB, execute the following command:
