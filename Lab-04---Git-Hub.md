@@ -6,6 +6,8 @@
 
 2.Unzip the folder and rename it to ‘introHCI’ inside Documents.
 
+![](https://github.com/SewmiGitHub/Images/blob/master/HCI/1.JPG)
+
 3.Go to https://github.com/IntroHCI/lab1 and Fork the lab, this will clone the repository in to the GitHub account.
 
 4.Copy the clone URL. That is,https://github.com/SewmiGitHub/lab1.git. This is because we need to push the change to the Github later on, and it is not possible if we clone the original repo, since we are not the owner of the original repo.
