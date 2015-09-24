@@ -37,7 +37,9 @@
 9.After adding more content to the portfolio, push it to GitHub using the following commands:
 
 gitconfig --global user.name "Sewmi Rajapaksha"
+
 gitconfig --global user.email "it12101566@my.sliit.lk"
+
 gitconfig --global push.default simple
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/HCI/9.JPG)
