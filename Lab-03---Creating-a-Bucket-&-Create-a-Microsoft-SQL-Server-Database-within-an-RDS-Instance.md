@@ -112,6 +112,7 @@ Select 'Launch DB Instance'
 9.You can view the RDS database instance that you created.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/11.JPG)
+
 10.Select the instance to view more detials.
 
 ![](https://github.com/SewmiGitHub/Images/blob/master/ESBP%20Lab%203/Instance/12.JPG)
